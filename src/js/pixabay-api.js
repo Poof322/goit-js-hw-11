@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-const API_KEY = 'ТУТ_СВІЙ_КЛЮЧ';
+const API_KEY = '56096585-ddb018c745b01879901fb568e';
 
 export function getImagesByQuery(query) {
   return axios
